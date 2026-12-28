@@ -1,16 +1,13 @@
-## Hi there 👋
+![erin. — Tools for creators. Code for the curious.](assets/header.svg)
 
-<!--
-**eriner13/eriner13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Projects
 
-Here are some ideas to get you started:
+[![Frame-Flow — Cloud-powered frame interpolation for video editors.](assets/frame-flow.svg)](https://github.com/eriner13/Frame-Flow)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Open Source
+
+[![FableCut — Merged PR #206: WebVTT caption import and export fix.](assets/fablecut.svg)](https://github.com/ronak-create/FableCut/pull/206)
+
+---
+
+Video processing · Automation · Open source

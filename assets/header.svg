@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-labelledby="title desc">
+<title id="title">erin. — Tools for creators. Code for the curious.</title><desc id="desc">Charcoal header with ivory type and muted teal film frames.</desc>
+<rect width="1000" height="220" rx="12" fill="#151E24"/>
+<g font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif"><text x="38" y="116" font-weight="650" font-size="90" letter-spacing="-5" fill="#EDF0ED">erin<tspan fill="#59B3A4">.</tspan></text><text x="41" y="165" font-size="29" font-weight="400" fill="#EDF0ED">Tools for creators. Code for the curious.</text></g>
+<g fill="none" stroke="#59B3A4" stroke-width="3" stroke-linejoin="round"><rect x="785" y="36" width="173" height="94" rx="2"/><rect x="747" y="58" width="173" height="94" rx="2" fill="#151E24"/><rect x="709" y="80" width="173" height="94" rx="2" fill="#151E24"/></g>
+</svg>
