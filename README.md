@@ -1,13 +1,7 @@
-![erin. — Tools for creators. Code for the curious.](assets/header.svg)
+<img src="assets/wordmark.svg" alt="erin." width="130" height="48">
 
-## Projects
+Tools for creators. Code for the curious.
 
-[![Frame-Flow — Cloud-powered frame interpolation for video editors.](assets/frame-flow.svg)](https://github.com/eriner13/Frame-Flow)
+**Project:** [Frame Flow](https://github.com/eriner13/Frame-Flow) · Cloud-powered frame interpolation for video editors.
 
-## Open Source
-
-[![FableCut — Merged PR #206: WebVTT caption import and export fix.](assets/fablecut.svg)](https://github.com/ronak-create/FableCut/pull/206)
-
----
-
-Video processing · Automation · Open source
+**Open source:** [FableCut #206](https://github.com/ronak-create/FableCut/pull/206) · WebVTT caption import and export fix (merged).
