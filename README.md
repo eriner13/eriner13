@@ -15,3 +15,5 @@ Tools for creators. Code for the curious.
 **Open source:**
 - [FableCut #206](https://github.com/ronak-create/FableCut/pull/206) · WebVTT caption import and export fix (merged).
 - [Video-sense #147](https://github.com/clean09/video-sense/pull/147) · Frame-accurate DaVinci Resolve EDL import documentation (merged).
+- [Snapvault #148](https://github.com/bilalfarukozdemir/snapvault/pull/148) · Preserved embedded video and audio links in saved articles (merged).
+- [RegLLM #320](https://github.com/esploro-group/regllm/pull/320) · Prevented ambiguous prompt lookups from selecting the wrong evaluation record (merged).
