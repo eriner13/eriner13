@@ -4,7 +4,8 @@ Interested in multimedia technology, AI and automation. Building open-source too
 
 **Tools &amp; technologies**
 
-<img src="assets/badge-python.svg" alt="Python" width="74" height="26"> <img src="assets/badge-javascript.svg" alt="JavaScript" width="94" height="26"> <img src="assets/badge-ffmpeg.svg" alt="FFmpeg" width="82" height="26"> <img src="assets/badge-jupyter.svg" alt="Jupyter" width="76" height="26"> <img src="assets/badge-git.svg" alt="Git" width="44" height="26">
+<img src="assets/badge-python.svg" alt="Python" width="74" height="26"> <img src="assets/badge-javascript.svg" alt="JavaScript" width="94" height="26"> <img src="assets/badge-ffmpeg.svg" alt="FFmpeg" width="82" height="26"> <img src="assets/badge-jupyter.svg" alt="Jupyter" width="76" height="26"> <img src="assets/badge-git.svg" alt="Git" width="44" height="26"><br>
+<img src="assets/badge-docker.svg" alt="Docker" width="74" height="26"> <img src="assets/badge-linux.svg" alt="Linux" width="66" height="26"> <img src="assets/badge-google-colab.svg" alt="Google Colab" width="114" height="26">
 
 ---
 
