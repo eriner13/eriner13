@@ -1,6 +1,6 @@
 <img src="assets/wordmark.svg" alt="erin." width="130" height="48">
 
-Tools for creators. Code for the curious.
+I’m a video editor exploring software development through open source. I build practical tools for creators, explore AI and automation, and contribute to projects that make creative workflows better.
 
 **Tools &amp; technologies**
 
