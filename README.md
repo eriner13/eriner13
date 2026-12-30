@@ -15,6 +15,6 @@ Interested in multimedia technology, AI and automation. Building open-source too
 
 - **FableCut** · [#206](https://github.com/ronak-create/FableCut/pull/206) WebVTT caption import and export fix.
 - **Video-sense** · [#147](https://github.com/clean09/video-sense/pull/147) Frame-accurate DaVinci Resolve EDL import documentation.
-- **Snapvault** · [#148](https://github.com/bilalfarukozdemir/snapvault/pull/148) Preserved embedded media links; [#152](https://github.com/bilalfarukozdemir/snapvault/pull/152) fixed adjacent media-link spacing.
+- **Snapvault** · [#148](https://github.com/bilalfarukozdemir/snapvault/pull/148) Preserved embedded media links; [#152](https://github.com/bilalfarukozdemir/snapvault/pull/152) fixed adjacent media-link spacing; [#213](https://github.com/bilalfarukozdemir/snapvault/pull/213) preserved article content when valid HTML omits closing tags.
 - **RegLLM** · [#320](https://github.com/esploro-group/regllm/pull/320) Prevented ambiguous prompt lookups from selecting the wrong evaluation record; [#324](https://github.com/esploro-group/regllm/pull/324) added verified synthetic call-transcript import fixtures and documentation.
 - **Voicegate** · [#46](https://github.com/esploro-group/voicegate/pull/46) Added verified synthetic call transcript fixtures and a deterministic RegLLM exporter.
