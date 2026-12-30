@@ -1,6 +1,6 @@
 <img src="assets/wordmark.svg" alt="erin." width="130" height="48">
 
-I’m a video editor exploring software development through open source. I build practical tools for creators, explore AI and automation, and contribute to projects that make creative workflows better.
+Interested in multimedia technology, AI and automation. Building open-source tools and contributing to projects that improve creative workflows.
 
 **Tools &amp; technologies**
 
