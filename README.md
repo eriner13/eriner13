@@ -15,6 +15,7 @@ Interested in multimedia technology, AI and automation. Building open-source too
 
 ### Selected open-source contributions
 
+- **Vita3K** · [#4838](https://github.com/Vita3K/Vita3K/pull/4838) Added sortable trophy counts by tier and improved column resizing in the Trophy Collection.
 - **FableCut** · [#206](https://github.com/ronak-create/FableCut/pull/206) WebVTT caption import and export fix.
 - **Video-sense** · [#147](https://github.com/clean09/video-sense/pull/147) Frame-accurate DaVinci Resolve EDL import documentation.
 - **Snapvault** · [#148](https://github.com/bilalfarukozdemir/snapvault/pull/148) Preserved embedded media links; [#152](https://github.com/bilalfarukozdemir/snapvault/pull/152) fixed adjacent media-link spacing; [#213](https://github.com/bilalfarukozdemir/snapvault/pull/213) preserved article content when valid HTML omits closing tags.
