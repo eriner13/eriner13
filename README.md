@@ -11,7 +11,7 @@ Interested in multimedia technology, AI and automation. Building open-source too
 
 **[Frame Flow](https://github.com/eriner13/Frame-Flow)** · Cloud-powered frame interpolation for video editors.
 
-**[Elimare](https://github.com/eriner13/elimare)** · Open-source, local-first creative toolkit for video editors and clippers.
+**[Elimare](https://github.com/eriner13/elimare)** · Open-source, local-first creative toolkit for video editors and clippers. *(In development)*
 
 ### Selected open-source contributions
 
