@@ -11,6 +11,8 @@ Interested in multimedia technology, AI and automation. Building open-source too
 
 **[Frame Flow](https://github.com/eriner13/Frame-Flow)** · Cloud-powered frame interpolation for video editors.
 
+**[Elimare](https://github.com/eriner13/elimare)** · Open-source, local-first creative toolkit for video editors and clippers.
+
 ### Selected open-source contributions
 
 - **FableCut** · [#206](https://github.com/ronak-create/FableCut/pull/206) WebVTT caption import and export fix.
