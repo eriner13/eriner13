@@ -2,7 +2,7 @@
 
 Software development across creative tools and open source | Python, JavaScript, TypeScript, C++, Rust & Bash.
 
-**12 merged PRs · 7 open-source projects**
+**13 merged PRs · 7 open-source projects**
 
 ### Projects
 
@@ -14,9 +14,9 @@ Open-source creative toolkit for editors and clippers, starting with sound disco
 
 ### Featured contributions
 
-**[Vita3K #4838](https://github.com/Vita3K/Vita3K/pull/4838)**<br>
+**Vita3K · [#4838](https://github.com/Vita3K/Vita3K/pull/4838) · [#4853](https://github.com/Vita3K/Vita3K/pull/4853)**<br>
 C++ · Qt<br>
-Added sortable trophy tier counts and persistent column resizing.
+Improved trophy sorting and persistent column resizing; added the DLC trophy-group type column.
 
 **[RegLLM #381](https://github.com/esploro-group/regllm/pull/381)**<br>
 Python · Agent tooling<br>
@@ -27,9 +27,9 @@ JavaScript · Video editing<br>
 Fixed WebVTT caption escaping during import and export.
 
 <details>
-<summary><strong>Full contribution history · 12 merged PRs</strong></summary>
+<summary><strong>Full contribution history · 13 merged PRs</strong></summary>
 
-- **Vita3K** · [#4838](https://github.com/Vita3K/Vita3K/pull/4838) Added sortable trophy counts by tier and improved column resizing in the Trophy Collection.
+- **Vita3K** · [#4838](https://github.com/Vita3K/Vita3K/pull/4838) Added sortable trophy counts by tier and improved column resizing in the Trophy Collection; [#4853](https://github.com/Vita3K/Vita3K/pull/4853) added the DLC trophy-group type column.
 - **FableCut** · [#206](https://github.com/ronak-create/FableCut/pull/206) WebVTT caption import and export fix.
 - **Video-sense** · [#147](https://github.com/clean09/video-sense/pull/147) Frame-accurate DaVinci Resolve EDL import documentation.
 - **Snapvault** · [#148](https://github.com/bilalfarukozdemir/snapvault/pull/148) Preserved embedded media links; [#152](https://github.com/bilalfarukozdemir/snapvault/pull/152) fixed adjacent media-link spacing; [#213](https://github.com/bilalfarukozdemir/snapvault/pull/213) preserved article content when valid HTML omits closing tags.
